@@ -1,0 +1,183 @@
+Linux (L2): RHEL 7/8/9, Ubuntu, systemd, LVM, networking, SSH, SELinux, cron, package management, troubleshooting.
+
+#  RHEL 7/8/9 
+
+= RHEL stands for Red Hat Enterprise Linux. 
+  It is a Linux operating system developed by Red Hat, primarily used in enterprise servers, data centers, production environments and cloud infrastructure.
+
+= RHEL 7, RHEL 8 and RHEL 9 are different major versions of the same operating system
+
+= Difference between RHEL 7, 8 and 9
+Feature	RHEL 7	RHEL 8	RHEL 9
+Release year	2014	2019	2022
+Kernel base version	3.10	4.18	5.14
+Package manager	YUM	DNF / YUM	DNF / YUM
+Service management	systemd	systemd	systemd
+Default file system	XFS	XFS	XFS
+Security	SELinux	SELinux	Enhanced security
+Firewall	firewalld	firewalld	firewalld
+Python default generation	Python 2	Python 3	Python 3
+Container tools	Docker (historically)	Podman	Podman
+
+2. How to check the RHEL version?
+= cat /etc/redhat-release
+
+3. Common RHEL administration commands
+These are important for your Linux L2 Administrator interview.
+Command	Purpose
+yum install httpd         	Install a package
+dnf install httpd    	      Install a package in RHEL 8/9
+systemctl status httpd	    Check service status
+journalctl -xe	            Troubleshoot system logs
+getenforce	                Check SELinux status
+
+Q1. What is RHEL?
+
+RHEL is an enterprise-grade Linux operating system developed by Red Hat that provides stability, security, scalability and enterprise support for production environments.
+
+Q2. What is the difference between RHEL 7 and RHEL 8?
+
+RHEL 8 introduces DNF-based package management, a newer kernel, improved security, Application Streams and container management tools such as Podman.
+
+Q3. What is the difference between YUM and DNF?
+
+YUM and DNF are package management tools used to install, update and remove software packages. 
+DNF is the next-generation package manager with improved dependency resolution and performance.
+
+Q4. How do you troubleshoot a failed service in RHEL?
+systemctl status httpd
+journalctl -u httpd -n 50
+journalctl -xe
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Ubuntu
+
+= Ubuntu is a Linux operating system developed and maintained by Canonical. 
+  It is based on Debian Linux and is widely used in servers, desktops, cloud infrastructure and DevOps environments.
+
+= 1. Ubuntu versions
+Ubuntu version	Release year	Type	Base kernel
+Ubuntu 18.04	2018	LTS	4.15
+Ubuntu 20.04	2020	LTS	5.4
+Ubuntu 22.04	2022	LTS	5.15
+Ubuntu 24.04	2024	LTS	6.8
+
+LTS stands for Long-Term Support. Ubuntu LTS releases generally provide five years of standard security maintenance, with extended coverage available through Ubuntu Pro.
+
+For example, Ubuntu 22.04 means it was released in April 2022.
+
+= 2. Difference between RHEL and Ubuntu
+Feature	RHEL	Ubuntu
+Developed by	Red Hat	Canonical
+Linux family	Red Hat	Debian
+Versions	7, 8, 9	20.04, 22.04, 24.04
+Package manager	YUM / DNF	APT
+Package format	.rpm	.deb
+Security	SELinux	AppArmor
+Firewall	firewalld	UFW
+Default filesystem (typical)	XFS	EXT4
+Apache service	httpd	apache2
+SSH service	sshd	ssh
+Service management	systemd	systemd
+Network configuration	NetworkManager	Netplan (modern releases)
+
+3. How to check the Ubuntu version?
+= cat /etc/os-release
+
+4. Common Ubuntu administration commands
+Command	Purpose
+sudo apt update	Update package information
+sudo apt upgrade	Upgrade installed packages
+sudo apt install apache2	Install Apache
+sudo apt remove apache2	Remove Apache
+dpkg -l	List installed packages
+systemctl status apache2	Check service status
+journalctl -xe	Check system logs
+
+5. What is the difference between Ubuntu and RHEL?
+= Ubuntu is based on Debian and uses APT for package management, whereas RHEL uses YUM or DNF. 
+Ubuntu primarily uses AppArmor for security, whereas RHEL uses SELinux. Both are widely used in enterprise environments.
+
+6. What is the difference between apt update and apt upgrade?
+- apt update refreshes the available package information from repositories.
+- apt upgrade upgrades installed packages to available newer versions.
+
+7. Where are system logs stored in Ubuntu?
+/var/log/
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Systemd
+
+= systemd is a system and service manager in Linux. 
+It is responsible for initializing the operating system during boot, managing system services, controlling processes and handling system shutdown.
+
+Important systemctl commands
+Command	Purpose
+systemctl start nginx	Start a service
+systemctl stop nginx	Stop a service
+systemctl restart nginx	Restart a service
+systemctl reload nginx	Reload configuration if supported
+systemctl status nginx	Check service status
+systemctl enable nginx	Enable service at boot
+systemctl disable nginx	Disable automatic startup
+systemctl is-active nginx	Check whether service is running
+systemctl is-enabled nginx	Check whether service is enabled
+systemctl daemon-reload	Reload systemd unit configurations
+systemctl --failed	List failed units
+systemctl list-units --type=service	List loaded service units
+
+Important journalctl commands
+Command	Purpose
+journalctl	View journal logs
+journalctl -xe	View recent logs with additional explanations
+journalctl -u nginx	View Nginx service logs
+journalctl -u nginx -f	Monitor live service logs
+journalctl -u nginx -n 50	View last 50 service log entries
+journalctl -b	View current boot logs
+journalctl -b -1	View previous boot logs, if retained
+journalctl -p err	View error-level and more severe logs
+journalctl --since today	View today's logs
+
+What is daemon-reload?
+The systemctl daemon-reload command instructs systemd to reload its unit file configurations. 
+It is required when creating or modifying systemd unit files.
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+LVM 
+
+LVM stands for Logical Volume Management.
+It is a storage management technology in Linux that allows administrators to create, extend, 
+resize and manage logical storage volumes more flexibly than traditional disk partitions.
+
+LVM is widely used in RHEL 7/8/9, Ubuntu and enterprise Linux servers.
+
+2. Advantages of LVM
+- Extend storage without rebuilding existing partitions.
+- Combine multiple physical disks into a single storage pool.
+- Resize logical volumes.
+- Create storage snapshots.
+- Extend supported filesystems without server downtime.
+- Move allocated storage between physical volumes.
+
+Important LVM commands
+Command	Purpose
+lsblk	List disks and partitions
+pvs	List physical volumes
+vgs	List volume groups
+lvs	List logical volumes
+pvcreate	Create a physical volume
+vgcreate	Create a volume group
+
+----------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
