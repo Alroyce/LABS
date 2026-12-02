@@ -95,7 +95,7 @@ some troubleshooting steps ----------------------
 when we have container and when we delete contasiner
 = history
 = cd /var/lib/docker/containers
-  473  docker inspect ac127099a92d
+  docker inspect ac127099a92d
 ** = "ResolvConfPath": "/var/lib/docker/containers/d17dd4b750145384eb47ba6417d5b92ddc268f1cf7d74beaa9aa6ba085381abb/resolv.conf",
 container full id = d17dd4b750145384eb47ba6417d5b92ddc268f1cf7d74beaa9aa6ba085381abb
 
