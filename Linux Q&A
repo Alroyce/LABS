@@ -187,8 +187,16 @@ As a Linux Administrator, you can use cron to automate:
 - Health checks
 - Report generation
 - Routine maintenance tasks
--------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
 
+SELinux 
+
+SELinux stands for Security-Enhanced Linux. 
+It is a Linux security mechanism that provides an additional layer of protection by controlling access 
+to files, directories, processes, applications and system resources.
+SELinux is commonly used in RHEL 7/8/9, CentOS, Rocky Linux and Fedora. Ubuntu primarily uses AppArmor instead.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
