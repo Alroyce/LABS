@@ -1,6 +1,23 @@
--------------------------------------------AWS------------------------------------------------------------------
+----------------------------------------AWS------------------------------------------------------------------
+AWS service	Full form / Name	Usage in DevOps
+EC2	Elastic Compute Cloud	Hosting Jenkins, applications and build servers
 
-EC2 Instance
+VPC	Virtual Private Cloud	Creating isolated cloud networks
+IAM	Identity and Access Management	Managing users, roles and permissions
+
+S3	Simple Storage Service	Storing artifacts, backups and Terraform state files
+EBS	Elastic Block Store	Persistent disk storage for EC2
+
+ELB	Elastic Load Balancing	Distributing application traffic
+ASG	Auto Scaling Group	Automatically scaling EC2 instances
+
+Route 53	DNS Service	Domain management and DNS routing
+CloudWatch	Monitoring Service	Monitoring metrics, logs and alarms
+
+EKS	Elastic Kubernetes Service	Managing Kubernetes clusters
+
+-------------------------------------EC2 Instance-------------------------------
+
 = EC2 stands for Elastic Compute Cloud. 
 It is an AWS service that provides virtual servers in the cloud to run applications, websites, databases and DevOps tools.
 
@@ -42,6 +59,16 @@ How have you used EC2 in your project?
 = I have hands-on experience provisioning and configuring Linux EC2 instances in AWS. I have used EC2 instances to configure Jenkins, Maven and Docker for CI/CD pipelines. 
   I have also worked with Terraform for infrastructure provisioning, security group configuration, SSH connectivity, Linux service management 
   and troubleshooting system-related issues.
+
+----------------------------------VPC	Virtual Private Cloud--------------------------------------------------------------------------
+
+# AWS - Amazon VPC is a logically isolated virtual network within AWS where we can launch and manage AWS resources such as EC2 instances.
+
+# It allows us to control the IP address range, subnets, routing, network connectivity and security of our cloud infrastructure.
+
+
+
+
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
