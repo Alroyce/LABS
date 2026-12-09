@@ -6,16 +6,24 @@ AWS Services	EC2, S3, VPC, IAM, EBS, Route 53, CloudWatch, ELB, ASG - Auto Scali
 ------------------------------------------------------------
         EC2 Instance
 ------------------------------------------------------------
-
-= EC2 stands for Elastic Compute Cloud. 
+1---------
+EC2 stands for Elastic Compute Cloud. 
 It is an AWS service that provides virtual servers in the cloud to run applications, websites, databases and DevOps tools.
 
 Instead of purchasing a physical server, we can create an EC2 instance based on our CPU, memory, storage and networking requirements.
 
+2-----
 AWS - achitecture
 AWS Cloud --> VPC --> Subnet --> Security Group --> [EC2 instance - (linux/windows -- CPU, RAM , Applications, EBS Storage].
 
-## Most production workloads start with General Purpose instances (such as the M family).
+3----
+How do you create ec2 instance ?
+= ec2 --> name --> type of OS IMAGES --> Type of AMI --> Instance type --> Key pair (create new (RSA--> file format --.pem file) --> 
+        
+      --> Network settings (ssh, https, secuity group) --> configure storage --> Advanced option like --> terminate instace then instance shutdown --> no of instance.
+
+4----
+Most production workloads start with General Purpose instances (such as the M family).
 
 5. How to connect to an EC2 Linux instance
 = ssh -i key.pem ubuntu@PUBLIC_IP
