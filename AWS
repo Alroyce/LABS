@@ -18,7 +18,7 @@ AWS Cloud --> VPC --> Subnet --> Security Group --> [EC2 instance - (linux/windo
 
 3----
 How do you create ec2 instance ?
-= ec2 --> name --> type of OS IMAGES --> Type of AMI --> Instance type --> Key pair (create new (RSA--> file format --.pem file) --> 
+= ec2 --> Create Instance --> Name --> type of OS IMAGES --> Type of AMI --> Instance type --> Key pair (create new (RSA--> file format --.pem file) --> 
         
       --> Network settings (ssh, https, secuity group) --> configure storage --> Advanced option like --> terminate instace then instance shutdown --> no of instance.
 
@@ -31,8 +31,8 @@ Most production workloads start with General Purpose instances (such as the M fa
 6. What is an EC2 instance?
 = EC2 is an AWS compute service that provides scalable virtual servers to deploy, manage and run applications in the cloud.
 
-7. What is the difference between stopping and terminating an EC2 instance?
-Stopping shuts down the instance temporarily while retaining EBS volumes. 
+7. What is the difference between stopping and terminating an EC2 instance..?
+Stopping shuts down the instance temporarily while retaining EBS volumes.
 Terminating permanently deletes the instance. 
 Attached EBS volume deletion depends on the Delete on Termination configuration.
 
@@ -52,10 +52,12 @@ What will you do if EC2 CPU utilization reaches 100%...?
 = Identify the high CPU-consuming process using top or ps, investigate application logs,
   check CloudWatch metrics, identify the root cause and take appropriate corrective action, such as optimizing the application or scaling the instance.
 
-How have you used EC2 in your project?
+How have you used EC2 in your project...?
 = I have hands-on experience provisioning and configuring Linux EC2 instances in AWS. I have used EC2 instances to configure Jenkins, Maven and Docker for CI/CD pipelines. 
   I have also worked with Terraform for infrastructure provisioning, security group configuration, SSH connectivity, Linux service management 
   and troubleshooting system-related issues.
+
+
 
 ----------------------------------VPC	Virtual Private Cloud--------------------------------------------------------------------------
 
