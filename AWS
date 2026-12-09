@@ -1,4 +1,7 @@
 ----------------------------------------AWS------------------------------------------------------------------
+AWS Services	EC2, S3, VPC, IAM, EBS, Route 53, CloudWatch, ELB, Auto Scaling, ECS, EKS, Lamda, RDS, 
+-------------------------------------------------------------------------------------------------------------
+
 AWS service	Full form / Name	Usage in DevOps
 EC2	Elastic Compute Cloud	Hosting Jenkins, applications and build servers
 
