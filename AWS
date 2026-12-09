@@ -1,23 +1,7 @@
 ----------------------------------------AWS------------------------------------------------------------------
-AWS Services	EC2, S3, VPC, IAM, EBS, Route 53, CloudWatch, ELB, Auto Scaling, ECS, EKS, Lamda, RDS, ALB, 
+AWS Services	EC2, S3, VPC, IAM, EBS, Route 53, CloudWatch, ELB, ASG - Auto Scaling, ECS, EKS, Lamda, RDS, ALB, 
 -------------------------------------------------------------------------------------------------------------
 
-AWS service	Full form / Name	Usage in DevOps
-EC2	Elastic Compute Cloud	Hosting Jenkins, applications and build servers
-
-VPC	Virtual Private Cloud	Creating isolated cloud networks
-IAM	Identity and Access Management	Managing users, roles and permissions
-
-S3	Simple Storage Service	Storing artifacts, backups and Terraform state files
-EBS	Elastic Block Store	Persistent disk storage for EC2
-
-ELB	Elastic Load Balancing	Distributing application traffic
-ASG	Auto Scaling Group	Automatically scaling EC2 instances
-
-Route 53	DNS Service	Domain management and DNS routing
-CloudWatch	Monitoring Service	Monitoring metrics, logs and alarms
-
-EKS	Elastic Kubernetes Service	Managing Kubernetes clusters
 
 ------------------------------------------------------------
         EC2 Instance
