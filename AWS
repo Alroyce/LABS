@@ -32,7 +32,7 @@ Most production workloads start with General Purpose instances (such as the M fa
 = EC2 is an AWS compute service that provides scalable virtual servers to deploy, manage and run applications in the cloud.
 
 7. What is the difference between stopping and terminating an EC2 instance..?
-Stopping shuts down the instance temporarily while retaining EBS volumes.
+=         Stopping shuts down the instance temporarily while retaining EBS volumes.
 Terminating permanently deletes the instance. 
 Attached EBS volume deletion depends on the Delete on Termination configuration.
 
@@ -49,7 +49,7 @@ Attached EBS volume deletion depends on the Delete on Termination configuration.
 For memory utilization, filesystem utilization and additional operating system metrics, we can configure the CloudWatch Agent.
 
 10. What will you do if EC2 CPU utilization reaches 100%...?
-= Identify the high CPU-consuming process using top or ps, investigate application logs,
+= Identify the high CPU-consuming process using top or ps, investigate application logs.
   check CloudWatch metrics, identify the root cause and take appropriate corrective action, such as optimizing the application or scaling the instance.
 
 11. How have you used EC2 in your project...?
