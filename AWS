@@ -60,6 +60,26 @@ For memory utilization, filesystem utilization and additional operating system m
 -------------------------------------------------------------------------------------------------
                    S3 Bucket
 -------------------------------------------------------------------------------------------------
+1. What is S3?
+Amazon S3 (Simple Storage Service) is a scalable, secure and highly durable object storage service provided by AWS to store and retrieve data.
+
+In DevOps, S3 is commonly used for storing application artifacts, Terraform state files, backups, application logs and static website files.
+
+2. S3 provides:
+- Virtually unlimited storage capacity.
+- 99.999999999% (11 nines) designed data durability.
+- Data encryption.
+- Object versioning.
+- Access management.
+- Lifecycle management.
+- Data replication.
+
+3. 
+
+
+
+
+
 
 
 
