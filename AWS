@@ -65,7 +65,7 @@ Amazon S3 (Simple Storage Service) is a scalable, secure and highly durable obje
 
 In DevOps, S3 is commonly used for storing application artifacts, Terraform state files, backups, application logs and static website files.
 
-2. S3 provides:
+2. S3 provides:-
 - Virtually unlimited storage capacity.
 - 99.999999999% (11 nines) designed data durability.
 - Data encryption.
