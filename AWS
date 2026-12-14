@@ -74,8 +74,33 @@ In DevOps, S3 is commonly used for storing application artifacts, Terraform stat
 - Lifecycle management.
 - Data replication.-- Data replication means making live copies of your data in more than one place and keeping them updated as changes happen
 
-3. 
+3. Create s3 bucket using terraform, with versioning ?
+= 
+resource "aws_s3_bucket" "spinartifact"{
+ bucket = "my-devops-artifact-2026"
 
+ tags = {
+  Name = "S3newbucket"
+  env = "dev"
+}
+}
+resource "aws_s3_bucket_versioning" "versioning" {  -------- seperate resource should be created.
+ bucket = aws_s3_bucket.spinartifact.id
+
+  versioning configuration {
+  status = "Enabled"
+ }
+}
+
+4. create a s3 bucket, with count of 2 ?
+= 
+resource "aws_s3_bucket" "speinartifact" {
+   bucket = "my-artifact-2026"
+}
+count = 2
+}
+
+5. 
 
 
 
