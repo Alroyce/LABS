@@ -1,5 +1,5 @@
 ----------------------------------------AWS------------------------------------------------------------------
-AWS Services	EC2, S3, VPC, IAM, EBS, Route 53, CloudWatch, ELB, ASG - Auto Scaling, ECS, EKS, Lamda, RDS, ALB, 
+AWS Services   EC2, S3, VPC, IAM, EBS, Route 53, CloudWatch, ELB, ASG - Auto Scaling, ECS, EKS, Lamda, RDS, ALB, 
 -------------------------------------------------------------------------------------------------------------
 
 
@@ -72,9 +72,18 @@ In DevOps, S3 is commonly used for storing application artifacts, Terraform stat
 - Object versioning.
 - Access management.
 - Lifecycle management.
-- Data replication.
+- Data replication.-- Data replication means making live copies of your data in more than one place and keeping them updated as changes happen
 
-3.
+3. 
+
+
+
+
+
+
+
+
+
 
 
 
