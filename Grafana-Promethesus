@@ -2,3 +2,49 @@
 ----------------------------------------------------------------------------------------------------------------------------
 Continous Development --> Continous Intergration --> Continoues Testing --> Continous Deployment -- Continouse Monitoring
 ----------------------------------------------------------------------------------------------------------------------------
+
+1.
+
+# The above 5 stages are carried out on loop contunously, till you achieve the desired product quality.
+# This is where the grafana comes into picture, where we can visualize the data and how its working in real time.
+
+It supports multiple data sources, including Prometheus, AWS CloudWatch, Loki, Elasticsearch and MySQL.
+
+2. Why do we need continous monitoring ?
+= there are 4 reasons 
+
+2.1.. Better nw visibality and transperancy. 
+= continous monitoring ensure the clarity on the state of the infrastucture by automatically collecting data to reflect the possible outages and important trends.
+
+2.2. Facilitates Rapid Responses.
+= continous monitoring also as the main reason is to  implement an alert system the immediately notifies right people whenever the IT incident has occured.
+= this reduce minimal damage and also eventually allowing the faster restoration of the system to optimal operation levels.
+
+2.3. It Minimises (reduces) the system downtime.
+= Consistent system monitoring quick necessary alerts help maintain system uptime by raising the alaram when there is a system outage or any application performance issue.
+
+2.4. Assist with Healthy Business performance.
+= Reduce the system downtime also minimize the negative impact on customer experince, thus safeguarding the losses in revenue or credibility.
+
+** Continouse monitoring can be used to track USER REACTIONS to software updates which is useful for several teams like, dev and quality assurance.
+
+3. What is Continouse monitoing ?
+= It is an automated process by which one can observe and detect compliance issues and security threats during each phase of devops pipeline.
+
+4. What is Grafana?
+Grafana is an open-source visualization and observability tool used to monitor infrastructure, applications, databases and Kubernetes clusters through interactive dashboards.
+4. Visualization Tools :- Grafana.
+
+        [ OR ]
+
+5. What is Grafana..?
+= Grafana is a multi-platform open source analystics and interactive visualization web application. It provides :-
+a. Charts
+b. Graphs
+c. Alerts
+
+6. 
+  
+
+
+
