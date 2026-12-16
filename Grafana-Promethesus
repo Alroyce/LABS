@@ -43,8 +43,20 @@ a. Charts
 b. Graphs
 c. Alerts  - When connected to data sources.
 
-6. 
-  
+6. Features of Grafana :-
+6.a Visualize
+= Garana has a plethora of visualization options to help you understand your data beautifully the second feature is alert and grafana seamlessly define
+
+6.b Alets 
+= Seamlessly define alerts where it makes sense - while you are in the data.
+
+6.c Unify 
+= Grafana suppots dozens of databases, natively. Mix them together in the same Dashboard.
+
+7. Which port does the grafana is running ?
+= 3000
+
+8. 
 
 
 
