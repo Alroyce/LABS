@@ -41,7 +41,7 @@ Grafana is an open-source visualization and observability tool used to monitor i
 = Grafana is a multi-platform open source analystics and interactive visualization web application. It provides :-
 a. Charts
 b. Graphs
-c. Alerts
+c. Alerts  - When connected to data sources.
 
 6. 
   
