@@ -40,10 +40,19 @@ Prometheus, Grafana and Splunk, the day-to-day activities typically include the 
 06:00 PM -- End-of-day handover
             Communicate pending activities and unresolved incidents.Email, Teams.
 
-
-            
 End-of-day handover
 Communicate pending activities and unresolved incidents.Email, Teams.
 
+2. Infrastructure monitoring and health checks
+Tools: Grafana, Prometheus, Splunk, AWS CloudWatch
 
+The first activity is generally to check the health of the infrastructure and applications.
+- Check CPU and memory utilization.
+- Check disk space and filesystem utilization.
+- Check EC2 instance status.
+- Check Kubernetes cluster health.
+- Check application availability.
+- Review overnight alerts and incidents.
+- Analyze application and server logs.
+- Verify load balancer target health.
 
