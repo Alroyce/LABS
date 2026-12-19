@@ -7,7 +7,7 @@ For an AWS DevOps Engineer working with Jenkins, GitHub, Maven, SonarQube, Docke
 Prometheus, Grafana and Splunk, the day-to-day activities typically include the following.
 
 1. Daily activities – Real-time project example :--
-2. 
+
 09:00 AM -- Infrastructure health check
                 Check production alerts, server health and overnight incidents.Grafana, Prometheus, CloudWatch
 
