@@ -39,6 +39,8 @@ Prometheus, Grafana and Splunk, the day-to-day activities typically include the 
 
 06:00 PM -- End-of-day handover
             Communicate pending activities and unresolved incidents.Email, Teams.
+
+
             
 End-of-day handover
 Communicate pending activities and unresolved incidents.Email, Teams.
